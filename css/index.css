@@ -65,3 +65,13 @@ nav {
 .video-resumen p {
     font-size: 17px;
     line-height: 1.5;
+}
+div{
+    display: flex;
+}
+h2{
+    font-size: 80px;
+}
+.video-resumen a img:hover{
+    transform: scale(1.15);
+} 
