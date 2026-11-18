@@ -11,7 +11,7 @@ header {
 }
 body {
     background-color: #d3d3d3;
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: 'Segoe UI', Arial, sans-serif;
     min-height: 100vh;
 }
 ol{
@@ -69,8 +69,10 @@ nav {
 div{
     display: flex;
 }
-h2{
+h2 {
     font-size: 80px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
 }
 .video-resumen a img:hover{
     transform: scale(1.15);
