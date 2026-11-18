@@ -10,6 +10,7 @@ header {
     padding-top: 0;
 }
 body {
+    width: 100%;
     background-color: #d3d3d3;
     font-family: 'Segoe UI', Arial, sans-serif;
     min-height: 100vh;
@@ -44,7 +45,7 @@ nav {
     gap: 5px;
 }
 .video-resumen {
-    width: 650px;
+    width: 390px;
     margin: 40px 30px;
     text-align: center;
 }
@@ -57,7 +58,7 @@ nav {
 }
 
 .video-resumen h2 {
-    font-size: 28px;
+    font-size: 20px;
     margin-top: 15px;
     margin-bottom: 10px;
 }
@@ -67,7 +68,11 @@ nav {
     line-height: 1.5;
 }
 div{
-    display: flex;
+    width: 80%;
+     display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    align-items: stretch;
 }
 h2 {
     font-size: 80px;
