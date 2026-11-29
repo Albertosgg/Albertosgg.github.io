@@ -82,3 +82,6 @@ h2 {
 .video-resumen a img:hover{
     transform: scale(1.15);
 } 
+footer{
+    text-align: center;
+}
