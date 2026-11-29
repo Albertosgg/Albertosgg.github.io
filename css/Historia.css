@@ -1,0 +1,48 @@
+header img {
+    width: 250px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+header {
+    width: 100%;
+    text-align: center;
+    padding-top: 0;
+}
+body {
+    width: 100%;
+    background-color: #d3d3d3;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+}
+ol{
+    padding: 30PX;
+    text-align: center;
+}
+li{
+    display: inline;
+    font-size: 40px;
+    text-align: center;
+    color: #212121;
+    
+}
+nav a {
+    color: #111;
+    text-decoration: none;
+    font-size: 38px;
+    font-weight: normal;
+    transition: color 0.3s ease;
+    padding: 20px;
+}
+nav a:hover {
+    color: purple;
+}
+nav {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}footer{
+    text-align: center;
+}

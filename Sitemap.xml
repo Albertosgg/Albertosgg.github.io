@@ -1,9 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset>
-    <url>
-        <loc>https://Albertosgg.github.io</loc>
-    </url>
-    <url>
-        <loc>https:://Albertosgg.github.io/enlaces.html</loc>
-        <priority>0.80</priority>
-    </urlset>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+       <loc>https://albertosgg.github.io/</loc>
+       <lastmod>2026-11-29T18:11:24+00:00</lastmod>
+       <priority>1.0000</priority>
+  </url>
+  <url>
+       <loc>https://albertosgg.github.io/Equipos.html</loc>
+       <lastmod>2026-11-29T18:11:24+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://albertosgg.github.io/Historia.html</loc>
+       <lastmod>2026-11-29T18:11:24+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://albertosgg.github.io/Partidos.html</loc>
+       <lastmod>2026-11-29T18:11:24+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://albertosgg.github.io/Enlaces.html</loc>
+       <lastmod>2026-11-29T18:11:24+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://albertosgg.github.io/index.html</loc>
+       <lastmod>2026-11-29T18:11:24+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+</urlset>
