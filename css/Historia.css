@@ -46,3 +46,36 @@ nav {
 }footer{
     text-align: center;
 }
+h1 {
+    color: white;
+    background-color: #1d428a;
+    text-align: center;
+    padding: 15px;
+}
+h2 {
+    color: #c8102e;
+}
+
+h2 a {
+    color: #c8102e;
+}
+
+h2 a:hover {
+    color: #1d428a;
+}
+
+table {
+    border-collapse: collapse;
+    width: 80%;
+    background-color: white;
+}
+
+th {
+    background-color: #1d428a;
+    color: white;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+
